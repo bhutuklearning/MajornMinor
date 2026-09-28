@@ -47,7 +47,7 @@ export default function MissionSection({ id }) {
                 About Us
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-primary-text font-normal leading-tight tracking-tight">
-                A gentle resonance to restore emotional balance and calm.
+                A gentle resonance to restore emotional balance and calmness.
               </h2>
             </div>
 
@@ -60,7 +60,7 @@ export default function MissionSection({ id }) {
                 <div className="space-y-1">
                   <h3 className="font-serif text-base text-primary-text font-medium">Auditory Neuroscience</h3>
                   <p className="text-xs text-secondary-text leading-relaxed">
-                    Research-backed sound structures designed to slow heart rate and lower cortisol levels.
+                    Research-backed sound structures designed to slow down heart rate and lower cortisol levels.
                   </p>
                 </div>
                 <div className="space-y-1">

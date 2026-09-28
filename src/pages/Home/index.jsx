@@ -7,6 +7,7 @@ import WhatWeDo from '../../components/sections/WhatWeDo';
 import Objectives from '../../components/sections/Objectives';
 import FocusAreasPreview from '../../components/sections/FocusAreasPreview';
 import GalleryPreview from '../../components/sections/GalleryPreview';
+import RecognizedBy from '../../components/sections/RecognizedBy';
 import CTA from '../../components/sections/CTA';
 import SectionDivider from '../../components/ui/SectionDivider';
 
@@ -26,14 +27,17 @@ export default function Home() {
     <>
       {/* SEO Metadata injection for Home Page */}
       <SEO 
-        title="Music-Based Mental Wellness" 
-        description="Pranava-Music Therapy Lab is a music-based mental wellness initiative founded at IIT Kharagpur. We guide recovery from anxiety, stress, loneliness, and trauma using research-backed sound therapies." 
+        title="Pranava Music Therapy Lab"
+        description="Pranava Music Therapy Lab at IIT Kharagpur explores research-backed music therapy and sound-based mental wellness for stress, anxiety, trauma, and loneliness."
         canonicalPath="/"
         breadcrumbs={[{ name: 'Home', path: '/' }]}
       />
       
       {/* Hero Section */}
       <Hero onExploreClick={handleExploreClick} />
+
+          {/* Recognition and institutional affiliations */}
+      <RecognizedBy />
       
       {/* Mission Section Wrapper for scroll-anchoring */}
       <div ref={missionRef} className="scroll-mt-16">

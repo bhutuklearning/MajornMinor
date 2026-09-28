@@ -11,31 +11,12 @@ export default function MissionVision() {
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
           
-          {/* Mission Card */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8 }}
-            className="space-y-4 p-8 sm:p-10 bg-surface border border-border"
-          >
-            <span className="font-sans text-xs tracking-widest uppercase text-primary-accent font-semibold block">
-              Our Mission
-            </span>
-            <h3 className="font-serif text-xl sm:text-2xl text-primary-text font-normal leading-snug">
-              To integrate music and neuroscience into accessible mental health practices, offering a sanctuary of sound for all in need.
-            </h3>
-            <p className="font-sans text-xs sm:text-sm text-secondary-text leading-relaxed">
-              We translate scientific insights into auditory experiences, hosting local gatherings, group listening sessions, and providing open-source tools designed to help minds decompress and recover.
-            </p>
-          </motion.div>
-
           {/* Vision Card */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8, delay: 0.15 }}
+            transition={{ duration: 0.8 }}
             className="space-y-4 p-8 sm:p-10 bg-surface border border-border"
           >
             <span className="font-sans text-xs tracking-widest uppercase text-secondary-accent font-semibold block">
@@ -46,6 +27,25 @@ export default function MissionVision() {
             </h3>
             <p className="font-sans text-xs sm:text-sm text-secondary-text leading-relaxed">
               We look forward to a future where cultural centers, universities, and health clinics incorporate sonic wellness programs, treating auditory recovery as a fundamental right of modern daily life.
+            </p>
+          </motion.div>
+
+          {/* Mission Card */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, delay: 0.15 }}
+            className="space-y-4 p-8 sm:p-10 bg-surface border border-border"
+          >
+            <span className="font-sans text-xs tracking-widest uppercase text-primary-accent font-semibold block">
+              Our Mission
+            </span>
+            <h3 className="font-serif text-xl sm:text-2xl text-primary-text font-normal leading-snug">
+              To integrate music and neuroscience into accessible mental health practices, offering a sanctuary of sound for all in need.
+            </h3>
+            <p className="font-sans text-xs sm:text-sm text-secondary-text leading-relaxed">
+              We translate scientific insights into auditory experiences, hosting local gatherings, group listening sessions, and providing open-source tools designed to help minds decompress and recover.
             </p>
           </motion.div>
 

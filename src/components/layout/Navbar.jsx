@@ -9,11 +9,23 @@ import { IMAGES } from '../../constants/images';
 /**
  * Sticky Navigation Bar with elegant scroll blur effects, hover dropdown bridge,
  * and responsive mobile drawer.
+ *
+ * Pages listed in LIGHT_BG_ROUTES have no dark hero image, so the navbar
+ * always renders in its solid (scrolled) style on those routes — preventing
+ * white text from vanishing against a white background.
  */
+const LIGHT_BG_ROUTES = ['/gallery', '/events', '/team'];
+
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+
+  // Force solid navbar on pages that have a light/white background (no dark hero)
+  const isLightBgPage = LIGHT_BG_ROUTES.some(
+    (route) => location.pathname === route || location.pathname.startsWith(route + '/')
+  );
+  const useSolidNav = isScrolled || isLightBgPage;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -38,31 +50,38 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-500 ${
-        isScrolled
+        useSolidNav
           ? 'bg-surface/95 backdrop-blur-md border-b border-border py-1 shadow-md'
           : 'bg-transparent border-b border-transparent py-2 md:py-4'
       }`}
     >
       <Container>
         <div className={`flex items-center justify-between transition-all duration-500 ${
-          isScrolled ? 'h-14 sm:h-16' : 'h-16 md:h-24'
+          useSolidNav ? 'h-14 sm:h-16' : 'h-16 md:h-24'
         }`}>
-          {/* Logo / Brand Name — top-left, dynamically sized */}
-          <Link
-            to="/"
-            className="flex shrink-0 items-center focus-visible:outline-none"
-            aria-label="Pranava Home"
-          >
-            <img
-              src={IMAGES.logo.src}
-              alt={IMAGES.logo.alt}
-              className={`w-auto object-contain object-left transition-all duration-500 ${
-                isScrolled 
-                  ? 'h-10 sm:h-12 max-w-[160px] sm:max-w-[200px]' 
-                  : 'h-12 sm:h-20 md:h-24 max-w-[180px] sm:max-w-[260px]'
-              } ${isScrolled ? 'opacity-100' : 'opacity-95'}`}
-            />
-          </Link>
+          {/* Left Logo Cluster: [Partner Logos] | divider | [Pranava Logo] */}
+          <div className="flex shrink-0 items-center gap-3">
+
+
+
+            {/* Pranava Main Logo — right of divider */}
+            <Link
+              to="/"
+              className="flex shrink-0 items-center focus-visible:outline-none"
+              aria-label="Pranava Home"
+            >
+              <img
+                src={IMAGES.logo.src}
+                alt={IMAGES.logo.alt}
+                className={`w-auto object-contain object-left transition-all duration-500 ${
+                  useSolidNav
+                    ? 'h-10 sm:h-12 max-w-[160px] sm:max-w-[200px]'
+                    : 'h-12 sm:h-20 md:h-24 max-w-[180px] sm:max-w-[260px]'
+                } ${useSolidNav ? 'opacity-100' : 'opacity-95'}`}
+              />
+            </Link>
+
+          </div>
 
           {/* Desktop Navigation Menu */}
           <nav className="hidden md:flex items-center space-x-8">
@@ -76,7 +95,7 @@ export default function Navbar() {
                     <Link
                       to={link.path}
                       className={`relative font-sans text-xs tracking-widest uppercase transition-colors duration-300 py-1.5 flex items-center gap-1 ${
-                        isScrolled
+                        useSolidNav
                           ? isActive
                             ? 'text-primary-accent font-semibold'
                             : 'text-secondary-text hover:text-primary-text'
@@ -90,7 +109,7 @@ export default function Navbar() {
                         <motion.div
                           layoutId="activeNavBorder"
                           className={`absolute bottom-0 left-0 right-0 h-[1.5px] ${
-                            isScrolled ? 'bg-primary-accent' : 'bg-white'
+                            useSolidNav ? 'bg-primary-accent' : 'bg-white'
                           }`}
                           transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                         />
@@ -127,7 +146,7 @@ export default function Navbar() {
                   key={link.path}
                   to={link.path}
                   className={`relative font-sans text-xs tracking-widest uppercase transition-colors duration-300 py-1.5 ${
-                    isScrolled
+                    useSolidNav
                       ? isActive
                         ? 'text-primary-accent font-semibold'
                         : 'text-secondary-text hover:text-primary-text'
@@ -141,7 +160,7 @@ export default function Navbar() {
                     <motion.div
                       layoutId="activeNavBorder"
                       className={`absolute bottom-0 left-0 right-0 h-[1.5px] ${
-                        isScrolled ? 'bg-primary-accent' : 'bg-white'
+                        useSolidNav ? 'bg-primary-accent' : 'bg-white'
                       }`}
                       transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                     />
@@ -151,12 +170,13 @@ export default function Navbar() {
             })}
           </nav>
 
+
           {/* Mobile Drawer Burger Button */}
           <button
             type="button"
             onClick={() => setIsOpen(!isOpen)}
             className={`md:hidden p-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent ${
-              isScrolled ? 'text-primary-text hover:text-primary-accent' : 'text-white hover:text-secondary-accent'
+              useSolidNav ? 'text-primary-text hover:text-primary-accent' : 'text-white hover:text-secondary-accent'
             }`}
             aria-expanded={isOpen}
             aria-label="Toggle Navigation Menu"
@@ -175,10 +195,11 @@ export default function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: 'easeInOut' }}
             className={`md:hidden w-full border-b border-border shadow-sm overflow-hidden ${
-              isScrolled ? 'bg-surface' : 'bg-[#172b29] text-white border-t border-[#234542]'
+              useSolidNav ? 'bg-surface' : 'bg-[#172b29] text-white border-t border-[#234542]'
             }`}
           >
             <nav className="px-6 py-8 space-y-4 flex flex-col">
+
               {NAV_LINKS.map((link) => {
                 const isActive = location.pathname === link.path || (link.path !== '/' && location.pathname.startsWith(link.path));
                 
@@ -186,7 +207,7 @@ export default function Navbar() {
                   return (
                     <div key={link.path} className="space-y-2.5 flex flex-col">
                       <span className={`font-sans text-xs tracking-widest uppercase pl-3 font-semibold ${
-                        isScrolled ? 'text-primary-text' : 'text-white'
+                        useSolidNav ? 'text-primary-text' : 'text-white'
                       }`}>
                         {link.label}
                       </span>
@@ -199,7 +220,7 @@ export default function Navbar() {
                               key={sublink.path}
                               to={sublink.path}
                               className={`font-sans text-xs tracking-widest uppercase py-1 transition-colors ${
-                                isScrolled
+                                useSolidNav
                                   ? isSubActive
                                     ? 'text-primary-accent font-semibold pl-2 border-l border-primary-accent'
                                     : 'text-secondary-text hover:text-primary-text'
@@ -222,7 +243,7 @@ export default function Navbar() {
                     key={link.path}
                     to={link.path}
                     className={`font-sans text-xs tracking-widest uppercase py-2 transition-colors ${
-                      isScrolled
+                      useSolidNav
                         ? isActive
                           ? 'text-primary-accent font-medium pl-3 border-l-2 border-primary-accent'
                           : 'text-secondary-text hover:text-primary-text pl-3'

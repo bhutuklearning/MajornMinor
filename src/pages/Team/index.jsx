@@ -22,12 +22,15 @@ import sayanpalPhoto from '../../assets/images/sayanpal.jpeg';
 import amritanshuPhoto from '../../assets/images/amritanshu-new.png';
 import avoysasmalPhoto from '../../assets/images/avoysasmal.jpeg';
 import pragatiPhoto from '../../assets/images/pragati.jpeg';
-import animeshPhoto from '../../assets/images/animesh.jpeg';
+import animeshPhoto from '../../assets/images/animesh.jpeg';      
 import supanotbasu from '../../assets/images/supanto-basu.jpg';
 import avitoshDas from '../../assets/images/avitosh.jpeg';
 import soumyadeepbera from "../../assets/images/soumodeep-bera.jpeg";
 import souravbera from "../../assets/images/sourav-bera.jpeg";
-
+import somnathPhoto from '../../assets/images/somnath.jpeg';
+import richaPhoto from '../../assets/images/Richa-Chopra.jpeg';
+import bcroyPhoto from '../../assets/images/Dr. B.C. Roy.jpeg';
+import suptendraphoto from '../../assets/images/Suptendra-Nath-Sarbadhikari.jpeg';
 /**
  * Our Team page showcasing project investigators, advisory members, and core staff,
  * organized into filterable segments using smooth tab transitions and authentic photos.
@@ -38,7 +41,7 @@ export default function Team() {
   const filters = [
     { key: 'pi-copi', label: 'PI & Co-PI' },
     { key: 'advisory', label: 'Advisory Committee' },
-    { key: 'team-members', label: 'Executive members' },
+    { key: 'team-members', label: 'Founding Members' },
     { key: 'expert-team', label: 'Expert Team' }
   ];
 
@@ -47,9 +50,9 @@ export default function Team() {
     {
       name: "Mr. Animesh Patra",
       role: "Principal Investigator (PI)",
-      affiliation: "Department of Bioscience and Biotechnology, IIT Kharagpur",
+      affiliation: null,
       category: "pi-copi",
-      photo: animeshPhoto,
+      photo: null,
       objectPosition: "object-top"
     },
     {
@@ -60,6 +63,27 @@ export default function Team() {
       photo: anandaroopPhoto
     },
     // Advisory Committee
+    {
+      name: "Dr. Richa Chopra",
+      role: "Assistant Professorr",
+      affiliation: "Centre of Excellence for Indian Knowledge Systems, IIT Kharagpur",
+      category: "advisory",
+      photo: richaPhoto
+    },
+    {
+      name: "Prof. Suptendra Nath Sarbadhikari",
+      role: "(Digital Health Expert & Medical Educator)",
+      affiliation: "MBBS, PhD, FIAHSI, Fellow and Faculty of PSG FAIMER-RI, Distinguished Fellow - HITLAB, TEDx Speaker, Former Member of the WHO Digital Health Expert Roster, Recipient of Dr. Rita Sood Memorial Oration Award",
+      category: "advisory",
+      photo: suptendraphoto
+    },
+    {
+      name: "Dr. B.C. Roy ",
+      role: "Assistant Professor",
+      affiliation: "Dr. B.C. Roy Multi-speciality Medical Research Centre, IIT Kharagpur",
+      category: "advisory",
+      photo: bcroyPhoto
+    },
     {
       name: "Prof. Joy Sen",
       role: "Professor",
@@ -100,7 +124,7 @@ export default function Team() {
     // Team Members
     {
       name: "Satyabrata Acharya",
-      role: " Conceptual Design & Research Implementation",
+      role: " Lead-Conceptual Design & Research Implementation",
       affiliation: "National Digital Library of India (NDLI), IIT Kharagpur",
       category: "team-members",
       photo: satyabrataPhoto
@@ -110,11 +134,11 @@ export default function Team() {
       role: "Program Coordinator & Technical Operations Lead",
       affiliation: "Academic Section, IIT Kharagpur",
       category: "team-members",
-      photo: null
+      photo: somnathPhoto
     },
     {
       name: "Alakananda Roy",
-      role: "Indian Music Expert & Training Lead",
+      role:  "Indian Music Expert & Training Lead, Community Engagement & Expressive Facilitation Coordinator",
       affiliation: "Community Engagement & Expressive Facilitation Coordinator, IIT Kharagpur",
       category: "team-members",
       photo: alakanandaPhoto,
@@ -122,7 +146,7 @@ export default function Team() {
     },
     {
       name: "Kaberi Ganguly",
-      role: "Community Engagement & Expressive Facilitation Coordinator",
+      role:  "Community Engagement & Expressive Facilitation Coordinator",
       affiliation: "Independent Voice Artist , IIT Kharagpur Campus Community",
       category: "team-members",
       photo: kaberiPhoto
@@ -144,7 +168,7 @@ export default function Team() {
     // Expert Team
 
     {
-      name: "Supanto Basu",
+      name: "Supantha Bosu",
       role: "Music Expert",
       affiliation: "",
       category: "expert-team",
@@ -175,14 +199,14 @@ export default function Team() {
     },
     {
       name: "Sayan Pal",
-      role: "Researcher",
+      role: "Research & Data Analysis",
       affiliation: "",
       category: "expert-team",
       photo: sayanpalPhoto
     },
     {
       name: "Pragati Jaiswal",
-      role: "Researcher",
+      role: "Research & Data Analysis",
       affiliation: "",
       category: "expert-team",
       photo: pragatiPhoto
@@ -196,7 +220,7 @@ export default function Team() {
     },
     {
       name: "Soumyadeep Bera",
-      role: "Market Research & Data Analysis",
+      role: " Research & Data Analysis",
       affiliation: "",
       category: "expert-team",
       photo: soumyadeepbera

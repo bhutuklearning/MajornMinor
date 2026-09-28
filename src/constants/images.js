@@ -17,12 +17,82 @@ import methodologyImage from '../assets/images/methodology.jpeg';
 import focusHeroImage from '../assets/images/focus-hero.jpeg';
 import gapNeuroscienceImage from '../assets/images/Gap-Nuroscience.jpeg';
 import contactHeroImage from '../assets/images/bg-contact-us.jpeg';
+import logoIITKgp75 from '../assets/images/logo-iit-kgp-75.jpg';
+import logoCulturalSymbols from '../assets/images/logo-cultural-symbols.jpg';
+import logoIITKgp from '../assets/images/iit-kgp.png';
+import galleryEvent1 from '../assets/gallery/img-1.jpeg';
+import galleryEvent2 from '../assets/gallery/img-2.jpeg';
+import galleryEvent3 from '../assets/gallery/img-3.jpeg';
+import galleryEvent4 from '../assets/gallery/img-4.jpeg';
+import galleryEvent5 from '../assets/gallery/img-5.jpeg';
+import galleryEvent6 from '../assets/gallery/img-6.jpeg';
+import galleryEvent7 from '../assets/gallery/img-7.jpeg';
+import galleryEvent8 from '../assets/gallery/img-8.jpeg';
+import galleryEvent2Image1 from '../assets/gallery/s-ii-007.jpeg' ;
+import galleryEvent2Image2 from '../assets/gallery/s-ii-002.jpeg';
+import galleryEvent2Image3 from '../assets/gallery/s-ii-003.jpeg';
+import galleryEvent2Image4 from '../assets/gallery/s-ii-004.jpeg';
+import galleryEvent2Image5 from '../assets/gallery/s-ii-005.jpeg';
+import galleryEvent2Image6 from '../assets/gallery/s-ii-006.jpeg';
+import galleryEvent2Image7 from '../assets/gallery/s-ii-001.jpeg';
+import galleryEvent2Image8 from '../assets/gallery/s-ii-008.jpeg';
+
 
 export const IMAGES = {
   logo: {
     src: logoImage,
     alt: 'Pranava Music Therapy Lab logo'
   },
+  navLogos: [
+    {
+      src: logoIITKgp75,
+      alt: 'IIT Kharagpur – 75 Years, Dedicated to the Service of the Nation'
+    },
+    {
+      src: logoCulturalSymbols,
+      alt: 'Indian Cultural Symbols – Unity in Diversity'
+    },
+    {
+      src: logoIITKgp,
+      alt: 'Indian Institute of Technology Kharagpur emblem'
+    }
+  ],
+  galleryEvents: [
+    {
+      id: 'music-therapy-session',
+      name: 'Music Therapy Session',
+      date: 'Pranava Music Therapy Lab',
+      cover: galleryEvent1,
+      coverAlt: 'Participants gathered for a music therapy session at IIT Kharagpur.',
+      images: [
+        { src: galleryEvent1, alt: 'Participants gathered for a music therapy session at IIT Kharagpur.' },
+        { src: galleryEvent2, alt: 'A musician performing during the Pranava music therapy session.' },
+        { src: galleryEvent3, alt: 'A wide view of the audience attending the music therapy session.' },
+        { src: galleryEvent4, alt: 'Participants listening to a live music therapy performance.' },
+        { src: galleryEvent5, alt: 'A detail from the Pranava session space.' },
+        { src: galleryEvent6, alt: 'The audience gathered inside the academy performance space.' },
+        { src: galleryEvent7, alt: 'A moment from the live music therapy programme.' },
+        { src: galleryEvent8, alt: 'Participants sharing the music therapy experience.' }
+      ]
+    },
+    {
+      id: 'music-therapy-session-ii',
+      name: 'Music Therapy Session - II',
+      date: 'Pranava Music Therapy Lab',
+      cover: galleryEvent2Image1,
+      coverAlt: 'Participants gathered for the second Pranava music therapy session.',
+      images: [
+        { src: galleryEvent2Image1, alt: 'Participants gathered for the second Pranava music therapy session.' },
+        { src: galleryEvent2Image2, alt: 'A moment from the second Pranava music therapy session.' },
+        { src: galleryEvent2Image3, alt: 'Participants taking part in the second music therapy session.' },
+        { src: galleryEvent2Image4, alt: 'A view of the second Pranava music therapy session.' },
+        { src: galleryEvent2Image5, alt: 'Participants attending the second music therapy session.' },
+        { src: galleryEvent2Image6, alt: 'A moment from the second music therapy session at Pranava.' },
+        { src: galleryEvent2Image7, alt: 'The audience during the second Pranava music therapy session.' },
+        { src: galleryEvent2Image8, alt: 'Participants sharing the second music therapy experience.' }
+      ]
+    }
+  ],
   home: {
     hero: heroHome,
     heroAlt: "A serene, peaceful space showing instruments, evoking a sense of calm and musical reflection.",

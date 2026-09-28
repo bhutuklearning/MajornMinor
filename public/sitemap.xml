@@ -4,44 +4,32 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-  <!-- Home Page -->
   <url>
-    <loc>https://major-and-minor.vercel.app/</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://pranava.iitkgp.ac.in/</loc>
   </url>
 
-  <!-- About Page -->
   <url>
-    <loc>https://major-and-minor.vercel.app/about</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pranava.iitkgp.ac.in/about</loc>
   </url>
 
-  <!-- Focus Areas Page -->
   <url>
-    <loc>https://major-and-minor.vercel.app/focus-areas</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://pranava.iitkgp.ac.in/team</loc>
   </url>
 
-  <!-- Events Page -->
   <url>
-    <loc>https://major-and-minor.vercel.app/events</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://pranava.iitkgp.ac.in/focus-areas</loc>
   </url>
 
-  <!-- Contact Page -->
   <url>
-    <loc>https://major-and-minor.vercel.app/contact</loc>
-    <lastmod>2026-07-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://pranava.iitkgp.ac.in/events</loc>
+  </url>
+
+  <url>
+    <loc>https://pranava.iitkgp.ac.in/gallery</loc>
+  </url>
+
+  <url>
+    <loc>https://pranava.iitkgp.ac.in/contact</loc>
   </url>
 
 </urlset>

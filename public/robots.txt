@@ -1,5 +1,5 @@
-# Pranava — robots.txt
-# https://major-and-minor.vercel.app/
+# Pranava Music Therapy Lab
+# https://pranava.iitkgp.ac.in/
 
 User-agent: *
 Allow: /
@@ -9,4 +9,4 @@ Disallow: /src/
 Disallow: /.git/
 
 # Sitemap location
-Sitemap: https://major-and-minor.vercel.app/sitemap.xml
+Sitemap: https://pranava.iitkgp.ac.in/sitemap.xml

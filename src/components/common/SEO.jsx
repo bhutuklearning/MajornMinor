@@ -1,8 +1,9 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
-const SITE_URL = 'https://major-and-minor.vercel.app';
-const SITE_NAME = 'Pranava-Music Therapy Lab';
+const SITE_URL = 'https://pranava.iitkgp.ac.in';
+const SITE_NAME = 'Pranava Music Therapy Lab';
+const SITE_TITLE_SUFFIX = ' | IIT Kharagpur';
 const DEFAULT_OG_IMAGE = `${SITE_URL}/P_logo.png`;
 
 /**
@@ -17,10 +18,10 @@ export default function SEO({
   ogType = 'website',
   ogImage,
   twitterCard = 'summary_large_image',
+  robots = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
   breadcrumbs = []     // [{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]
 }) {
-  // Browser tab always shows the brand name.
-  const titleTag = SITE_NAME;
+  const titleTag = title ? `${title}${title.includes('IIT Kharagpur') ? '' : SITE_TITLE_SUFFIX}` : SITE_NAME;
 
   const defaultDesc =
     'Pranava is a music-based mental wellness initiative founded at IIT Kharagpur. We use research-backed sound therapies to alleviate anxiety, stress, trauma, and loneliness.';
@@ -56,7 +57,7 @@ export default function SEO({
       <title>{titleTag}</title>
       <meta name="description" content={metaDescription} />
       <link rel="canonical" href={canonicalUrl} />
-      <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+      <meta name="robots" content={robots} />
 
       {/* Open Graph / Facebook */}
       <meta property="og:type" content={ogType} />
@@ -74,6 +75,38 @@ export default function SEO({
       <meta name="twitter:description" content={metaDescription} />
       <meta name="twitter:image" content={imageUrl} />
       <meta name="twitter:site" content="@pranavamusictherapylab" />
+
+      <script type="application/ld+json">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Organization',
+          name: SITE_NAME,
+          alternateName: ['Pranava', 'Pranava-Music Therapy Lab'],
+          url: SITE_URL,
+          logo: DEFAULT_OG_IMAGE,
+          description: metaDescription,
+          areaServed: {
+            '@type': 'Country',
+            name: 'India'
+          },
+          parentOrganization: {
+            '@type': 'CollegeOrUniversity',
+            name: 'Indian Institute of Technology Kharagpur',
+            url: 'https://www.iitkgp.ac.in/'
+          }
+        })}
+      </script>
+
+      <script type="application/ld+json">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: SITE_NAME,
+          alternateName: 'Pranava',
+          url: SITE_URL,
+          inLanguage: 'en-IN'
+        })}
+      </script>
 
       {/* BreadcrumbList Structured Data */}
       {breadcrumbSchema && (

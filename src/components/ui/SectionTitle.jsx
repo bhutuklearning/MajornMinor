@@ -3,7 +3,7 @@ import { cn } from '../../utils/cn';
 
 /**
  * Editorial title component with headings in Playfair Display (Serif)
- * and body/subtitles in Inter (Sans).
+ * and body/subtitles in Inter (Sans)
  */
 export default function SectionTitle({
   title,

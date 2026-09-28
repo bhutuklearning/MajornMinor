@@ -10,12 +10,13 @@ export const NAV_LINKS = [
   },
   { label: 'Focus Areas', path: '/focus-areas' },
   { label: 'Events', path: '/events' },
+  { label: 'Gallery', path: '/gallery' },
   { label: 'Contact', path: '/contact' }
 ];
 
 export const CONTACT_INFO = {
   email: 'musictherapylabpranava@gmail.com',
-  phone: '+91-9933137876',
+  phone: '03222-250-256',
   address: 'The Academy of Classical and Folk Arts, IIT Kharagpur, West Bengal, India',
   socials: [
     {

@@ -298,7 +298,7 @@ Generate an optimized production bundle:
 npm run build
 ```
 
-The compiled output will be placed in the `dist/` directory, ready for deployment to any static hosting provider such as Vercel, Netlify, or GitHub Pages.
+The compiled output will be placed in the `dist/` directory. Upload the contents of `dist/` to the IIT Kharagpur web server, including `index.html`, `assets/`, `robots.txt`, `sitemap.xml`, `P_logo.png`, and `.htaccess` when Apache rewrite support is enabled.
 
 ### Previewing the Production Build
 
