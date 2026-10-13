@@ -77,7 +77,7 @@ export const IMAGES = {
     },
     {
       id: 'music-therapy-session-ii',
-      name: 'Music Therapy Session - II',
+      name: 'Music Therapy Lab',
       date: 'Pranava Music Therapy Lab',
       cover: galleryEvent2Image1,
       coverAlt: 'Participants gathered for the second Pranava music therapy session.',

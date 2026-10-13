@@ -31,6 +31,7 @@ import somnathPhoto from '../../assets/images/somnath.jpeg';
 import richaPhoto from '../../assets/images/Richa-Chopra.jpeg';
 import bcroyPhoto from '../../assets/images/Dr. B.C. Roy.jpeg';
 import suptendraphoto from '../../assets/images/Suptendra-Nath-Sarbadhikari.jpeg';
+
 /**
  * Our Team page showcasing project investigators, advisory members, and core staff,
  * organized into filterable segments using smooth tab transitions and authentic photos.
@@ -52,7 +53,7 @@ export default function Team() {
       role: "Principal Investigator (PI)",
       affiliation: null,
       category: "pi-copi",
-      photo: null,
+      photo: animeshPhoto,
       objectPosition: "object-top"
     },
     {
@@ -64,7 +65,7 @@ export default function Team() {
     },
     // Advisory Committee
     {
-      name: "Dr. Richa Chopra",
+      name: "Prof Richa Chopra",
       role: "Assistant Professorr",
       affiliation: "Centre of Excellence for Indian Knowledge Systems, IIT Kharagpur",
       category: "advisory",
@@ -72,15 +73,15 @@ export default function Team() {
     },
     {
       name: "Prof. Suptendra Nath Sarbadhikari",
-      role: "(Digital Health Expert & Medical Educator)",
-      affiliation: "MBBS, PhD, FIAHSI, Fellow and Faculty of PSG FAIMER-RI, Distinguished Fellow - HITLAB, TEDx Speaker, Former Member of the WHO Digital Health Expert Roster, Recipient of Dr. Rita Sood Memorial Oration Award",
+      role: "Digital Health Expert & Medical Educator",
+      affiliation: "MBBS, PhD, FIAHSI, Fellow and Faculty of PSG FAIMER-RI, Distinguished Fellow - HITLAB, TEDx Speaker, Former Director of Health informatics , Ministry of Health & Family Walfare, Former member of WHO Health Expert ",
       category: "advisory",
       photo: suptendraphoto
     },
     {
-      name: "Dr. B.C. Roy ",
+      name: "Dr. Arindam Ghosh ", // its change later13/10/2026
       role: "Assistant Professor",
-      affiliation: "Dr. B.C. Roy Multi-speciality Medical Research Centre, IIT Kharagpur",
+      affiliation: " Multi-speciality Medical Research Centre, IIT Kharagpur",
       category: "advisory",
       photo: bcroyPhoto
     },
@@ -116,7 +117,7 @@ export default function Team() {
     {
       name: "Prof. Amiyangshu De",
       role: "Associate Professor",
-      affiliation: "School of Pharmacy, Seacom Skills University",
+      affiliation: "Postdoctoral Fellow, Department of Physical Medicine Nd Rehab, University of Missouri, Columbia,USA",
       category: "advisory",
       photo: amiyangshudePhoto,
       objectPosition: "object-top"

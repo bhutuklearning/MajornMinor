@@ -7,6 +7,7 @@ import Button from '../../components/ui/Button';
 import CTA from '../../components/sections/CTA';
 import { IMAGES } from '../../constants/images';
 import pranavaPoster from '../../assets/images/Pranava-poster.jpeg';
+import posterTwo from '../../assets/images/poster-2.jpeg';
 
 /**
  * Events page — shows the official Pranava poster and a Register button,
@@ -15,11 +16,30 @@ import pranavaPoster from '../../assets/images/Pranava-poster.jpeg';
 export default function Events() {
   const [activeFilter, setActiveFilter] = useState('all');
 
+  const events = [
+    {
+      id: 'pranava-music-therapy-lab',
+      poster: pranavaPoster,
+      alt: 'Pranava – The Music Therapy Lab event poster',
+      category: 'sound-workshops'
+    },
+    {
+      id: 'pranava-music-therapy-lab-2',
+      poster: posterTwo,
+      alt: 'Pranava Music Therapy Lab event poster',
+      category: 'sound-workshops'
+    }
+  ];
+
   const filters = [
     { key: 'all', label: 'All Events' },
     { key: 'sound-workshops', label: 'Workshops' },
     { key: 'academic-seminars', label: 'Seminars' }
   ];
+
+  const visibleEvents = activeFilter === 'all'
+    ? events
+    : events.filter(event => event.category === activeFilter);
 
   const handleRegister = () => {
     window.open('https://docs.google.com/forms/d/e/1FAIpQLSeJITfcEf8Gk74bYyRdVw7oK1lkUKq46ykiyjwTVCh7jBYlbQ/viewform?usp=publish-editor', '_blank');
@@ -69,38 +89,35 @@ export default function Events() {
             ))}
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: 'easeOut' }}
-            className="max-w-3xl mx-auto"
-          >
-            {/* Decorative Card */}
-            <div className="relative bg-bg border border-primary-accent/15 hover:border-primary-accent/35 rounded-2xl p-6 sm:p-10 shadow-sm hover:shadow-lg transition-all duration-500 group flex flex-col items-center gap-10">
-
-              {/* Glowing gradient top border */}
-              <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-primary-accent via-secondary-accent to-primary-accent rounded-t-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-300" />
-
-              {/* Poster Image */}
-              <div className="w-full rounded-xl overflow-hidden shadow-md">
-                <img
-                  src={pranavaPoster}
-                  alt="Pranava – The Music Therapy Lab event poster"
-                  className="w-full h-auto object-contain"
-                  loading="lazy"
-                />
-              </div>
-
-              {/* Register Button */}
-              <Button
-                onClick={handleRegister}
-                className="px-12 py-3 text-sm tracking-widest"
+          <div className="grid grid-cols-1 gap-8 max-w-3xl mx-auto">
+            {visibleEvents.map(event => (
+              <motion.div
+                key={event.id}
+                initial={{ opacity: 0, y: 24 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, ease: 'easeOut' }}
+                className="relative bg-bg border border-primary-accent/15 hover:border-primary-accent/35 rounded-2xl p-6 sm:p-10 shadow-sm hover:shadow-lg transition-all duration-500 group flex flex-col items-center gap-10"
               >
-                Register for the Event
-              </Button>
+                <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-primary-accent via-secondary-accent to-primary-accent rounded-t-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-300" />
 
-            </div>
-          </motion.div>
+                <div className="w-full rounded-xl overflow-hidden shadow-md">
+                  <img
+                    src={event.poster}
+                    alt={event.alt}
+                    className="w-full h-auto object-contain"
+                    loading="lazy"
+                  />
+                </div>
+
+                <Button
+                  onClick={handleRegister}
+                  className="px-12 py-3 text-sm tracking-widest"
+                >
+                  Register for the Event
+                </Button>
+              </motion.div>
+            ))}
+          </div>
         </Container>
       </section>
 
@@ -108,4 +125,3 @@ export default function Events() {
     </>
   );
 }
-
