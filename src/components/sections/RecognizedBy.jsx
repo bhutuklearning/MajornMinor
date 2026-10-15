@@ -21,15 +21,15 @@ export default function RecognizedBy() {
               Recognized By
             </h2>
             <p className="font-sans text-sm text-secondary-text leading-relaxed mt-4">
-              Our work is connected to respected academic and cultural institutions that support the study and practice of music, wellness, and Indian knowledge traditions.
+
             </p>
           </div>
 
-          <div className="w-full lg:max-w-2xl grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
+          <div className="w-full lg:max-w-2xl grid grid-cols-3 gap-3 sm:gap-6 lg:gap-8">
             {IMAGES.navLogos.map(logo => (
               <div
                 key={logo.alt}
-                className="h-56 sm:h-64 flex items-center justify-center overflow-hidden"
+                className="h-28 sm:h-40 lg:h-52 flex items-center justify-center overflow-hidden"
               >
                 <img
                   src={logo.src}

@@ -65,27 +65,6 @@ export default function Team() {
     },
     // Advisory Committee
     {
-      name: "Prof Richa Chopra",
-      role: "Assistant Professorr",
-      affiliation: "Centre of Excellence for Indian Knowledge Systems, IIT Kharagpur",
-      category: "advisory",
-      photo: richaPhoto
-    },
-    {
-      name: "Prof. Suptendra Nath Sarbadhikari",
-      role: "Digital Health Expert & Medical Educator",
-      affiliation: "MBBS, PhD, FIAHSI, Fellow and Faculty of PSG FAIMER-RI, Distinguished Fellow - HITLAB, TEDx Speaker, Former Director of Health informatics , Ministry of Health & Family Walfare, Former member of WHO Health Expert ",
-      category: "advisory",
-      photo: suptendraphoto
-    },
-    {
-      name: "Dr. Arindam Ghosh ", // its change later13/10/2026
-      role: "Assistant Professor",
-      affiliation: " Multi-speciality Medical Research Centre, IIT Kharagpur",
-      category: "advisory",
-      photo: bcroyPhoto
-    },
-    {
       name: "Prof. Joy Sen",
       role: "Professor",
       affiliation: "Department of Architecture & Regional Planning, IIT Kharagpur",
@@ -100,11 +79,32 @@ export default function Team() {
       photo: arnabroyPhoto
     },
     {
+      name: "Prof. Suptendra Nath Sarbadhikari",
+      role: "Digital Health Expert & Medical Educator",
+      affiliation: "MBBS, PhD, FIAHSI, Fellow and Faculty of PSG FAIMER-RI, Distinguished Fellow - HITLAB, TEDx Speaker, Former Director of Health informatics , Ministry of Health & Family Walfare, Former member of WHO Health Expert ",
+      category: "advisory",
+      photo: suptendraphoto
+    },
+    {
+      name: "Prof Richa Chopra",
+      role: "Assistant Professorr",
+      affiliation: "Centre of Excellence for Indian Knowledge Systems, IIT Kharagpur",
+      category: "advisory",
+      photo: richaPhoto
+    },
+    {
       name: "Prof. Rajlakshmi Guha",
       role: "Associate Professor",
       affiliation: "Rekhi Centre of Excellence for the Science of Happiness, IIT Kharagpur",
       category: "advisory",
       photo: rajlakshmiPhoto
+    },
+    {
+      name: "Dr. Arindam Ghosh ", // its change later13/10/2026
+      role: "Assistant Professor",
+      affiliation: " Multi-speciality Medical Research Centre, IIT Kharagpur",
+      category: "advisory",
+      photo: bcroyPhoto
     },
     {
       name: "Prof. Arindam Patra",
