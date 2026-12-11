@@ -9,6 +9,7 @@ import { IMAGES } from '../../constants/images';
 import pranavaPoster from '../../assets/images/Pranava-poster.jpeg';
 import posterTwo from '../../assets/images/poster-2.jpeg';
 import posterThree from '../../assets/images/poster-3.jpeg';
+import posterFour from '../../assets/images/poster-4.png';
 
 /**
  * Events page — shows the official Pranava poster and a Register button,
@@ -34,6 +35,12 @@ export default function Events() {
       id: 'pranava-music-therapy-lab-3',
       poster: posterThree,
       alt: 'Pranava Music Therapy Lab event poster',
+      category: 'sound-workshops'
+    },
+    {
+      id: 'sing-smile-unwind',
+      poster: posterFour,
+      alt: 'Sing, Smile & Unwind: Discover the Joy of Music, hosted by Supantha Bose on 19 November 2026 at IIT Kharagpur',
       category: 'sound-workshops'
     }
   ];
