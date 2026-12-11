@@ -14,10 +14,7 @@ export default function RecognizedBy() {
           className="flex flex-col lg:flex-row items-start justify-between gap-10 lg:gap-16"
         >
           <div className="max-w-md text-center lg:text-left lg:pt-1">
-            <span className="font-sans text-xs tracking-widest uppercase text-secondary-accent font-semibold">
-              In Good Company
-            </span>
-            <h2 className="font-serif text-3xl sm:text-4xl text-primary-text font-normal leading-tight tracking-tight mt-3">
+            <h2 className="inline-block font-serif text-3xl sm:text-4xl text-primary-text font-normal leading-tight tracking-tight mt-3 border-b-2 border-primary-accent pb-2">
               Recognized By
             </h2>
             <p className="font-sans text-sm text-secondary-text leading-relaxed mt-4">

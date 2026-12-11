@@ -8,6 +8,7 @@ import CTA from '../../components/sections/CTA';
 import { IMAGES } from '../../constants/images';
 import pranavaPoster from '../../assets/images/Pranava-poster.jpeg';
 import posterTwo from '../../assets/images/poster-2.jpeg';
+import posterThree from '../../assets/images/poster-3.jpeg';
 
 /**
  * Events page — shows the official Pranava poster and a Register button,
@@ -26,6 +27,12 @@ export default function Events() {
     {
       id: 'pranava-music-therapy-lab-2',
       poster: posterTwo,
+      alt: 'Pranava Music Therapy Lab event poster',
+      category: 'sound-workshops'
+    },
+    {
+      id: 'pranava-music-therapy-lab-3',
+      poster: posterThree,
       alt: 'Pranava Music Therapy Lab event poster',
       category: 'sound-workshops'
     }

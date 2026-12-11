@@ -1,6 +1,6 @@
 // Centralized image constants to support easy swaps, lazy loading, and future CDN/WebP configurations.
 import logoImage from '../assets/images/logo-p.png';
-import heroHome from '../assets/images/hero-home.jpg';
+import heroHome from '../assets/images/hero-home.png';
 import heroAbout from '../assets/images/about-hero.png';
 import aboutHomeImage from '../assets/images/about-us-home.jpeg';
 import whatWeDoImage from '../assets/images/what-we-do-new.jpeg';
@@ -36,6 +36,15 @@ import galleryEvent2Image5 from '../assets/gallery/s-ii-005.jpeg';
 import galleryEvent2Image6 from '../assets/gallery/s-ii-006.jpeg';
 import galleryEvent2Image7 from '../assets/gallery/s-ii-001.jpeg';
 import galleryEvent2Image8 from '../assets/gallery/s-ii-008.jpeg';
+import galleryEvent3Image1 from '../assets/gallery/img-001-s3.jpeg';
+import galleryEvent3Image2 from '../assets/gallery/img-002-s3.jpeg';
+import galleryEvent3Image3 from '../assets/gallery/img-003-s3.jpeg';
+import galleryEvent3Image4 from '../assets/gallery/img-004-s3.jpeg';
+import galleryEvent3Image5 from '../assets/gallery/img-005-s3.jpeg';
+import galleryEvent3Image6 from '../assets/gallery/img-006-s3.jpeg';
+import galleryEvent3Image7 from '../assets/gallery/img-007-s3.jpeg';
+import galleryEvent3Image8 from '../assets/gallery/img-008-s3.jpeg';
+import galleryEvent3Image9 from '../assets/gallery/img-009-s3.jpeg';
 
 
 export const IMAGES = {
@@ -91,11 +100,29 @@ export const IMAGES = {
         { src: galleryEvent2Image7, alt: 'The audience during the second Pranava music therapy session.' },
         { src: galleryEvent2Image8, alt: 'Participants sharing the second music therapy experience.' }
       ]
+    },
+    {
+      id: 'music-therapy-session-iii',
+      name: 'Music Therapy Lab',
+      date: 'Pranava Music Therapy Lab',
+      cover: galleryEvent3Image3,
+      coverAlt: 'Participants attending the music therapy lab session.',
+      images: [
+        { src: galleryEvent3Image1, alt: 'Participants gathered for a music therapy lab session.' },
+        { src: galleryEvent3Image2, alt: 'A speaker presenting during the music therapy lab session.' },
+        { src: galleryEvent3Image3, alt: 'Participants attending the music therapy lab session.' },
+        { src: galleryEvent3Image4, alt: 'A view of the music therapy lab session space.' },
+        { src: galleryEvent3Image5, alt: 'Participants taking part in the music therapy lab session.' },
+        { src: galleryEvent3Image6, alt: 'A moment from the music therapy lab session.' },
+        { src: galleryEvent3Image7, alt: 'The audience gathered during the music therapy lab session.' },
+        { src: galleryEvent3Image8, alt: 'Participants sharing the music therapy lab experience.' },
+        { src: galleryEvent3Image9, alt: 'A wide view of the music therapy lab session.' }
+      ]
     }
   ],
   home: {
     hero: heroHome,
-    heroAlt: "A serene, peaceful space showing instruments, evoking a sense of calm and musical reflection.",
+    heroAlt: 'A collage of Pranava music therapy sessions, participants, and performances.',
     aboutSection: aboutHomeImage,
     aboutSectionAlt: "Classical Indian music theme showing a performer with tanpura amidst flower petals and warm ambient light.",
     whatWeDoImage: whatWeDoImage,

@@ -60,11 +60,7 @@ export default function Navbar() {
           useSolidNav ? 'h-14 sm:h-16' : 'h-16 md:h-24'
         }`}>
           {/* Left Logo Cluster: [Partner Logos] | divider | [Pranava Logo] */}
-          <div className="flex shrink-0 items-center gap-3">
-
-
-
-            {/* Pranava Main Logo — right of divider */}
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             <Link
               to="/"
               className="flex shrink-0 items-center focus-visible:outline-none"
@@ -80,6 +76,33 @@ export default function Navbar() {
                 } ${useSolidNav ? 'opacity-100' : 'opacity-95'}`}
               />
             </Link>
+            <div
+              aria-hidden="true"
+              className={`h-8 w-px sm:h-10 ${useSolidNav ? 'bg-border' : 'bg-white/40'}`}
+            />
+            <div className="flex flex-col items-start gap-0.5">
+              <span
+                className={`hidden font-sans text-[0.55rem] font-semibold tracking-[0.16em] uppercase sm:block ${
+                  useSolidNav ? 'text-secondary-text' : 'text-white/75'
+                }`}
+              >
+                Recognized by
+              </span>
+              <div className="flex items-center gap-1 sm:gap-1.5">
+                {IMAGES.navLogos.map((logo) => (
+                  <div
+                    key={logo.alt}
+                    className="flex h-9 w-9 items-center justify-center rounded-md border border-white/50 bg-white p-0.5 shadow-sm sm:h-10 sm:w-10 md:h-12 md:w-12"
+                  >
+                    <img
+                      src={logo.src}
+                      alt={logo.alt}
+                      className="h-full w-full object-contain"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
 
           </div>
 

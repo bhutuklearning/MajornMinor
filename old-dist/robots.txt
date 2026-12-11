@@ -1,0 +1,12 @@
+# Pranava Music Therapy Lab
+# https://pranava.iitkgp.ac.in/
+
+User-agent: *
+Allow: /
+
+# Block access to internal build artifacts
+Disallow: /src/
+Disallow: /.git/
+
+# Sitemap location
+Sitemap: https://pranava.iitkgp.ac.in/sitemap.xml

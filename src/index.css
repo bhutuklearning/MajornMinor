@@ -10,6 +10,10 @@
   --color-border: #E5E5E5;
   --color-divider: #ECECEC;
   --color-hover-accent: #2E5552;
+  --color-hero-accent: #8A4B08;
+  --color-hero-ink: #2A211B;
+  --color-hero-ivory: #F7F1E5;
+  --color-hero-gold: #E5BE69;
 }
 
 @theme {
@@ -22,9 +26,14 @@
   --color-border: var(--color-border);
   --color-divider: var(--color-divider);
   --color-hover-accent: var(--color-hover-accent);
+  --color-hero-accent: var(--color-hero-accent);
+  --color-hero-ink: var(--color-hero-ink);
+  --color-hero-ivory: var(--color-hero-ivory);
+  --color-hero-gold: var(--color-hero-gold);
 
   --font-serif: "Playfair Display", Georgia, serif;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
 }
 
 /* Smooth Scrolling */
