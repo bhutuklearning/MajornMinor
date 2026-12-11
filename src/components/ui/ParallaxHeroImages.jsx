@@ -33,7 +33,7 @@ function ParallaxImage({ src, position, pointerX, pointerY, index }) {
   );
 }
 
-export default function ParallaxHeroImages({ images, backgroundImage, children }) {
+export default function ParallaxHeroImages({ images, mobileImages = images, backgroundImage, children }) {
   const reducedMotion = useReducedMotion();
   const rawPointerX = useMotionValue(0);
   const rawPointerY = useMotionValue(0);
@@ -83,7 +83,7 @@ export default function ParallaxHeroImages({ images, backgroundImage, children }
       <div className="relative z-10 flex w-full flex-col items-center">
         {children}
         <div className="mt-2 flex w-full max-w-[14rem] items-center justify-center gap-3 px-4 xl:hidden">
-          {images.slice(0, 2).map((src, index) => (
+          {mobileImages.slice(0, 2).map((src, index) => (
             <div
               key={`${src}-mobile-${index}`}
               className={`aspect-[4/3] w-1/2 overflow-hidden rounded-xl border border-surface/80 bg-surface shadow-xl ${

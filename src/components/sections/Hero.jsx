@@ -3,13 +3,22 @@ import Button from '../ui/Button';
 import { IMAGES } from '../../constants/images';
 import ParallaxHeroImages from '../ui/ParallaxHeroImages';
 
-const heroImages = IMAGES.galleryEvents.flatMap((event) =>
-  event.images.slice(0, 2).map(({ src }) => src)
-);
+const heroImages = [
+  IMAGES.galleryEvents[0].images[0].src,
+  IMAGES.galleryEvents[2].images[2].src,
+  ...IMAGES.galleryEvents[1].images.slice(0, 2).map(({ src }) => src)
+];
+const mobileHeroImages = IMAGES.galleryEvents[0].images
+  .slice(0, 2)
+  .map(({ src }) => src);
 
 export default function Hero({ onExploreClick }) {
   return (
-    <ParallaxHeroImages images={heroImages} backgroundImage={IMAGES.home.hero}>
+    <ParallaxHeroImages
+      images={heroImages}
+      mobileImages={mobileHeroImages}
+      backgroundImage={IMAGES.home.hero}
+    >
       <div className="relative z-10 mx-4 flex max-w-3xl flex-col items-center gap-5 bg-transparent px-6 py-8 text-center sm:mx-6 sm:px-12 sm:py-10">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
